@@ -1,0 +1,20 @@
+
+newmtl Texture0
+
+illum 4
+map_Ka TOP.jpg
+map_Kd TOP.jpg
+Ks 0.500 0.500 0.500
+Ns 20
+Nr 0.250
+Combine Add
+
+newmtl Texture1
+
+illum 4
+map_Ka BOTTOM.jpg
+map_Kd BOTTOM.jpg
+Ks 0.500 0.500 0.500
+Ns 20
+Nr 0.250
+Combine Add
